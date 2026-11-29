@@ -61,18 +61,19 @@ flowchart LR
 
 ```
 ochre/
-├── client/              # React + Vite frontend
+├── client/              # React 19 + TypeScript frontend with Monaco editor
 │   └── src/
 │       ├── components/  # Workspace, file tree, chat, and UI
 │       ├── editor/      # Monaco editor & Yjs binding layer
 │       ├── hooks/       # WebSocket, presence, and state hooks
 │       └── services/    # API and auth helpers
-├── server/              # Node.js + WebSocket server
+├── server/              # Node.js + WebSocket synchronization hub
 │   └── src/
 │       ├── database/    # Postgres pool & fallback store
 │       ├── routes/      # Auth & project REST endpoints
 │       └── websocket/   # Yjs sync hub & disk persistence
-└── ochre_docs/          # Persisted binary document state (.bin)
+├── prototype/           # Standalone browser prototype (Noir)
+└── package.json         # Root monorepo scripts
 ```
 
 ---
@@ -83,6 +84,12 @@ ochre/
 
 * Node.js 18+
 * npm 9+
+
+Install dependencies across the monorepo with:
+
+```bash
+npm run install:all
+```
 
 ### 1. Start the Server
 

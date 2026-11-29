@@ -32,3 +32,6 @@ logs/
 
 # Binary/data files
 *.bin
+
+# Ochre runtime document persistence
+ochre_docs/
