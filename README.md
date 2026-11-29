@@ -1,8 +1,16 @@
-# Ochre
+<div align="center">
 
-A collaborative code editor with real-time multi-cursor sync, powered by Yjs CRDTs, WebSockets, and Monaco.
+<img width="350" height="250" alt="ochre" src="https://github.com/user-attachments/assets/8213820a-86e2-45c0-8138-0ee25aa5e963" />
 
-[Demo Video](https://www.youtube.com/watch?v=QoFjLHuWyBI)
+# **ochre.**
+
+*A collaborative code editor with real-time multi-cursor sync, powered by Yjs CRDTs, WebSockets, and Monaco.*
+
+<br/>
+
+[Demo Video](https://www.youtube.com/watch?v=QoFjLHuWyBI) · [Architecture](#architecture) · [How Sync Works](#how-sync-works) · [Quickstart](#getting-started) · [Roadmap](#roadmap)
+
+</div>
 
 ---
 
